@@ -1,0 +1,6 @@
+Peek-A-Play Login Screen
+
+Features:
+- Parent Login
+- Child Profile Selection
+- Secure Access
